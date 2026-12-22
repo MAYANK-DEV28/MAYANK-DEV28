@@ -8,11 +8,12 @@ I care about honest analysis. I verify data quality instead of assuming it, keep
 - 🔭 **Focus:** data analysis, statistics, predictive modeling, data visualization
 - 🌍 **Goal:** to deepen my studies in data analysis and information/computer engineering in Europe
 
-## 📊 Data Projects
+## 📊 Projects
 
 | Project | What I did | Key result |
 |---|---|---|
 | [Italy Earthquake Analysis](https://github.com/MAYANK-DEV28/italy-earthquake-analysis) | 15,232 INGV earthquakes in Sicily & Calabria (2005–2024): data collection from an API, Gutenberg–Richter fit, geospatial cross-section, time series, SQL | **b = 0.99**; deep quakes trace the Ionian slab dipping **≈ 61°** (r = 0.83) |
+| [Italy Earthquake API](https://github.com/MAYANK-DEV28/italy-earthquake-api) | REST API on the same INGV catalog: repeatable ingest pipeline, PostgreSQL, FastAPI, Docker, automated tests and CI | 17,000+ earthquakes since 2005; **37 tests**; statistics match the pandas analysis |
 | [World Happiness Report EDA](https://github.com/MAYANK-DEV28/world-happiness-report-analysis) | Statistical EDA of 156 countries: distributions, correlation analysis, significance tests, outlier review | GDP, health & social support most linked to happiness (**r ≈ 0.78–0.79**); generosity not significant (p = 0.35) |
 | [Breast Cancer Diagnosis Prediction](https://github.com/MAYANK-DEV28/breast-cancer-diagnosis-prediction) | End-to-end health-data project: cleaning → EDA → feature engineering → modeling, with a baseline and leakage-free pipeline | Logistic Regression: **97.4% accuracy, ROC-AUC 0.997** |
 | [Predictive Modeling with ML](https://github.com/MAYANK-DEV28/predictive-modeling-ml) | Compared Logistic Regression, Decision Tree and Random Forest using confusion matrices and ROC curves | Best model: **98.2% accuracy, ROC-AUC 0.995** |
@@ -28,7 +29,7 @@ I care about honest analysis. I verify data quality instead of assuming it, keep
 
 ## 🛠️ Tools
 
-**Python** · pandas · NumPy · scikit-learn · SciPy · **SQL (SQLite)** · REST APIs · Matplotlib · Seaborn · Jupyter · Git & GitHub
+**Python** · pandas · NumPy · scikit-learn · SciPy · **SQL (PostgreSQL, SQLite)** · FastAPI · Docker · pytest · Matplotlib · Seaborn · Jupyter · Git & GitHub
 
 ## 📫 Contact
 
