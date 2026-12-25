@@ -33,4 +33,4 @@ I care about honest analysis. I verify data quality instead of assuming it, keep
 
 ## 📫 Contact
 
-[LinkedIn](https://www.linkedin.com/in/mayank-patel-11ba29304) · Design & video work: [portfolio](https://mayank-dev28.github.io/)
+[LinkedIn](https://www.linkedin.com/in/mayank-patel-11ba29304)
